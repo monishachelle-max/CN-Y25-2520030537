@@ -10,5 +10,5 @@
   * CCNA: Switching, Routing, and Wireless Essentials
   * CCNA: Enterprise Networking, Security, and Automation
 * **Projects:**
-  - EndSem Project (Review 1 Presentation)
-  - SETU Project (Review 1 Presentation)
+  * EndSem Project (Review 1 Presentation)
+  * SETU Project (Review 1 Presentation)
